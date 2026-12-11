@@ -115,7 +115,7 @@ Kubernetes Core 최종 Gallery(`10/05/gallery`)에서 EKS 변형만 골랐다. R
 
 | 파일 | 항목 | 값 |
 |------|------|------|
-| `infra/core/providers.tf` | `backend "s3"` 의 `bucket` | state 버킷 이름(`tf-core-gallery-tfstate-kdt10`) |
+| `infra/core/providers.tf` | `backend "s3"` 의 `bucket` | state 버킷 이름(`tf-core-gallery-tfstate-{UNIQUE-S3BUCKET-PREFIX}`) |
 | `infra/core/terraform.tfvars` | `infra_eks_access_admin_principals` | kubectl을 사용할 IAM 주체(예: `user/{IAM_USER_NAME}`). ARN의 계정 ID는 Terraform이 실행 계정으로 채운다 |
 
 ### 생성
