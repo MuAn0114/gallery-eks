@@ -9,7 +9,7 @@ resource "aws_iam_role" "this" {
       Effect = "Allow"
 
       Principal = {
-        Federated = data.aws_iam_openid_connect_provider.github.arn
+        Federated = aws_iam_openid_connect_provider.this.arn
       }
 
       Condition = {
