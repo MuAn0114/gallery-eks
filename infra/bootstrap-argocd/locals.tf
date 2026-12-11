@@ -7,7 +7,7 @@ locals {
 
   # core의 platform 계층이 생성한 클러스터 이름과 같은 규칙이다
   eks = {
-    name = "${local.namespace}-eks-main"
+    name = "${local.namespace}-eks-MaIn"
   }
 
   argocd = {
